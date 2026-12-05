@@ -24,7 +24,7 @@ Aqui estão alguns dos projetos que venho desenvolvendo e adicionando ao meu por
 
 Página profissional responsiva feita com HTML, CSS e JavaScript, com apresentação, projetos demonstrativos e contatos.
 
-[Repositório do portfólio](https://github.com/victorbernardo18-oss/portfolio-pessoal)
+[Site online](https://victorbernardo18-oss.github.io/portfolio-pessoal/) | [Repositório do portfólio](https://github.com/victorbernardo18-oss/portfolio-pessoal)
 
 ### To-Do List
 
