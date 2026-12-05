@@ -16,7 +16,15 @@ Desenvolvedor em formacao, focado em **HTML, CSS e JavaScript**, criando projeto
 ![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Projeto Em Destaque
+## Projetos Em Destaque
+
+Aqui estão alguns dos projetos que venho desenvolvendo e adicionando ao meu portfólio.
+
+### Portfólio pessoal
+
+Página profissional responsiva feita com HTML, CSS e JavaScript, com apresentação, projetos demonstrativos e contatos.
+
+[Repositório do portfólio](https://github.com/victorbernardo18-oss/portfolio-pessoal)
 
 ### To-Do List
 
