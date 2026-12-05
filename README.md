@@ -6,8 +6,8 @@ Desenvolvedor web em formação, com foco em **HTML, CSS e JavaScript**. Uso pro
 
 - **[Portfólio pessoal — site online](https://victorbernardo18-oss.github.io/portfolio-pessoal/)**
 - [Código do portfólio pessoal](https://github.com/victorbernardo18-oss/portfolio-pessoal)
-- **[Vitrine de projetos — site online](https://victorbernardo18-oss.github.io/todo-list/)**
-- [Código da vitrine de projetos](https://github.com/victorbernardo18-oss/todo-list)
+- **[Vitrine de projetos — site online](https://victorbernardo18-oss.github.io/vitrine-de-projetos/)**
+- [Código da vitrine de projetos](https://github.com/victorbernardo18-oss/vitrine-de-projetos)
 
 ## Projetos em destaque
 
