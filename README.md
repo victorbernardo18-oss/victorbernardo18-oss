@@ -1,12 +1,21 @@
 # João Vitor Bernardo dos Santos
 
-Desenvolvedor em formacao, focado em **HTML, CSS e JavaScript**, criando projetos praticos para evoluir em frontend, interface e logica de programacao.
+Desenvolvedor web em formação, com foco em **HTML, CSS e JavaScript**. Uso projetos práticos para desenvolver interfaces responsivas, lógica e boas práticas de organização.
 
-## Sobre Mim
+## Portfólio
 
-- Estudando desenvolvimento web com foco em pratica real
-- Construindo projetos para fortalecer minha base em frontend
-- Usando o GitHub como vitrine da minha evolucao e dos meus estudos
+- **[Portfólio pessoal — site online](https://victorbernardo18-oss.github.io/portfolio-pessoal/)**
+- [Código do portfólio pessoal](https://github.com/victorbernardo18-oss/portfolio-pessoal)
+- **[Vitrine de projetos — site online](https://victorbernardo18-oss.github.io/todo-list/)**
+- [Código da vitrine de projetos](https://github.com/victorbernardo18-oss/todo-list)
+
+## Projetos em destaque
+
+| Projeto | O que pratiquei | Links |
+|---|---|---|
+| **Weather App** | API Open-Meteo, busca de cidades e geolocalização | [Site](https://victorbernardo18-oss.github.io/weather-app/) · [Código](https://github.com/victorbernardo18-oss/weather-app) |
+| **Lista de tarefas** | JavaScript, filtros, edição e armazenamento local | [Código](https://github.com/victorbernardo18-oss/PROJETO-LISTA-DE-TAREFAS-COM-JS) |
+| **Sorteio de números** | Lógica e interações com JavaScript | [Código](https://github.com/victorbernardo18-oss/PROJETOSORTEIO) |
 
 ## Tecnologias
 
@@ -16,40 +25,9 @@ Desenvolvedor em formacao, focado em **HTML, CSS e JavaScript**, criando projeto
 ![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Projetos Em Destaque
-
-Aqui estão alguns dos projetos que venho desenvolvendo e adicionando ao meu portfólio.
-
-### Portfólio pessoal
-
-Página profissional responsiva feita com HTML, CSS e JavaScript, com apresentação, projetos demonstrativos e contatos.
-
-[Site online](https://victorbernardo18-oss.github.io/portfolio-pessoal/) | [Repositório do portfólio](https://github.com/victorbernardo18-oss/portfolio-pessoal)
-
-### To-Do List
-
-Aplicacao de lista de tarefas com JavaScript puro, interface responsiva, prioridades, busca, persistencia com `localStorage` e suporte como aplicativo no navegador.
-
-[Repositorio](https://github.com/victorbernardo18-oss/todo-list) | [Aplicacao online](https://victorbernardo18-oss.github.io/todo-list/)
-
-## O Que Voce Encontra Aqui
-
-- Projetos praticos de HTML, CSS e JavaScript
-- Exercicios de interface e organizacao visual
-- Aplicacoes para praticar DOM, eventos e armazenamento local
-- Evolucao constante na apresentacao dos repositorios
-
-## Objetivo Profissional
-
-Quero transformar estudo em projetos cada vez mais bem construidos, melhorando codigo, interface, organizacao e apresentacao profissional no GitHub.
-
-## Proximos Passos
-
-- Criar projetos mais completos para portfolio
-- Evoluir meus projetos com melhor experiencia de usuario
-- Aprender mais sobre responsividade, APIs e boas praticas de JavaScript
-- Fortalecer minha presenca profissional no GitHub
-
 ## Contato
 
-[Meu GitHub](https://github.com/victorbernardo18-oss)
+- [LinkedIn](https://www.linkedin.com/in/jooao-vitor-bernardo/)
+- [GitHub](https://github.com/victorbernardo18-oss)
+
+Estou construindo novos projetos para praticar e ampliar este portfólio.
